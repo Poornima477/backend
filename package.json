@@ -1,9 +1,9 @@
 {
   "name": "backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "This is vodeo series on backend with javascript",
   "license": "ISC",
-  "author": "",
+  "author": "Poornima",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
